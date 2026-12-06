@@ -1,10 +1,24 @@
 {
   "stats": {
-    "videoCount": 8,
+    "videoCount": 9,
     "reelCount": 0,
-    "fetchedAt": "2026-12-05T15:29:30.840Z"
+    "fetchedAt": "2026-12-06T15:32:06.007Z"
   },
   "items": [
+    {
+      "id": "wvADkHTinSA",
+      "platform": "youtube",
+      "kind": "video",
+      "title": "ChatGPT Roast Part - 2 | with Bhadhithudu Bharath #funny #teluguroastvideos #chatgpt #roasting",
+      "url": "https://www.youtube.com/watch?v=wvADkHTinSA",
+      "thumbnail": {
+        "src": "/content/yt/yt_wvADkHTinSA.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "publishedAt": "2026-12-06T07:52:05+00:00",
+      "views": 94
+    },
     {
       "id": "ooYeoV-7uk4",
       "platform": "youtube",
@@ -17,7 +31,7 @@
         "height": 720
       },
       "publishedAt": "2026-12-04T03:17:34+00:00",
-      "views": 53
+      "views": 59
     },
     {
       "id": "_JvF5R8tUKc",
@@ -59,7 +73,7 @@
         "height": 720
       },
       "publishedAt": "2026-07-24T04:15:43+00:00",
-      "views": 71
+      "views": 75
     },
     {
       "id": "N8M7LSd_Acs",
@@ -73,7 +87,7 @@
         "height": 720
       },
       "publishedAt": "2026-07-20T03:30:06+00:00",
-      "views": 24
+      "views": 25
     },
     {
       "id": "IvXNGanQRLQ",
@@ -87,7 +101,7 @@
         "height": 720
       },
       "publishedAt": "2026-07-19T14:09:53+00:00",
-      "views": 31
+      "views": 33
     },
     {
       "id": "QXmKHqH0Llo",
@@ -101,7 +115,7 @@
         "height": 720
       },
       "publishedAt": "2026-05-30T05:10:54+00:00",
-      "views": 48
+      "views": 50
     },
     {
       "id": "vZWOlpEmduQ",
@@ -119,5 +133,5 @@
     }
   ],
   "source": "rss",
-  "updatedAt": "2026-12-05T15:29:30.840Z"
+  "updatedAt": "2026-12-06T15:32:06.007Z"
 }
