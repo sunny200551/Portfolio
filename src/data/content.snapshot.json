@@ -1,10 +1,38 @@
 {
   "stats": {
-    "videoCount": 9,
+    "videoCount": 11,
     "reelCount": 0,
-    "fetchedAt": "2026-12-06T15:32:06.007Z"
+    "fetchedAt": "2026-12-07T19:02:28.383Z"
   },
   "items": [
+    {
+      "id": "sRQwonD9-i0",
+      "platform": "youtube",
+      "kind": "short",
+      "title": "ChatGPT Trend Adigi mari…. Eating Mingulu #shorts #funny #youtubeshorts #telugu",
+      "url": "https://www.youtube.com/watch?v=sRQwonD9-i0",
+      "thumbnail": {
+        "src": "/content/yt/yt_sRQwonD9-i0.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "publishedAt": "2026-12-07T05:30:38+00:00",
+      "views": 1141
+    },
+    {
+      "id": "IMDkRQ0hVGw",
+      "platform": "youtube",
+      "kind": "short",
+      "title": "ChatGPT tho Mingulu part 2 #funnymoments #shorts #funny #roast #youtubeshorts",
+      "url": "https://www.youtube.com/watch?v=IMDkRQ0hVGw",
+      "thumbnail": {
+        "src": "/content/yt/yt_IMDkRQ0hVGw.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "publishedAt": "2026-12-06T16:38:14+00:00",
+      "views": 364
+    },
     {
       "id": "wvADkHTinSA",
       "platform": "youtube",
@@ -17,7 +45,7 @@
         "height": 720
       },
       "publishedAt": "2026-12-06T07:52:05+00:00",
-      "views": 94
+      "views": 140
     },
     {
       "id": "ooYeoV-7uk4",
@@ -31,7 +59,7 @@
         "height": 720
       },
       "publishedAt": "2026-12-04T03:17:34+00:00",
-      "views": 59
+      "views": 66
     },
     {
       "id": "_JvF5R8tUKc",
@@ -45,7 +73,7 @@
         "height": 720
       },
       "publishedAt": "2026-09-14T13:40:21+00:00",
-      "views": 50
+      "views": 53
     },
     {
       "id": "NhmlhwOkA64",
@@ -59,7 +87,7 @@
         "height": 720
       },
       "publishedAt": "2026-07-29T02:54:09+00:00",
-      "views": 178
+      "views": 181
     },
     {
       "id": "HxUSNBwjwpA",
@@ -73,7 +101,7 @@
         "height": 720
       },
       "publishedAt": "2026-07-24T04:15:43+00:00",
-      "views": 75
+      "views": 76
     },
     {
       "id": "N8M7LSd_Acs",
@@ -101,7 +129,7 @@
         "height": 720
       },
       "publishedAt": "2026-07-19T14:09:53+00:00",
-      "views": 33
+      "views": 35
     },
     {
       "id": "QXmKHqH0Llo",
@@ -115,7 +143,7 @@
         "height": 720
       },
       "publishedAt": "2026-05-30T05:10:54+00:00",
-      "views": 50
+      "views": 52
     },
     {
       "id": "vZWOlpEmduQ",
@@ -129,9 +157,9 @@
         "height": 720
       },
       "publishedAt": "2026-04-30T03:30:06+00:00",
-      "views": 110
+      "views": 112
     }
   ],
   "source": "rss",
-  "updatedAt": "2026-12-06T15:32:06.007Z"
+  "updatedAt": "2026-12-07T19:02:28.383Z"
 }
