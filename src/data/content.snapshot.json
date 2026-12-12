@@ -2,7 +2,7 @@
   "stats": {
     "videoCount": 11,
     "reelCount": 0,
-    "fetchedAt": "2026-12-11T23:15:26.867Z"
+    "fetchedAt": "2026-12-12T21:58:10.595Z"
   },
   "items": [
     {
@@ -17,7 +17,7 @@
         "height": 720
       },
       "publishedAt": "2026-12-07T05:30:38+00:00",
-      "views": 1234
+      "views": 1239
     },
     {
       "id": "IMDkRQ0hVGw",
@@ -31,7 +31,7 @@
         "height": 720
       },
       "publishedAt": "2026-12-06T16:38:14+00:00",
-      "views": 397
+      "views": 398
     },
     {
       "id": "wvADkHTinSA",
@@ -45,7 +45,7 @@
         "height": 720
       },
       "publishedAt": "2026-12-06T07:52:05+00:00",
-      "views": 189
+      "views": 191
     },
     {
       "id": "ooYeoV-7uk4",
@@ -161,5 +161,5 @@
     }
   ],
   "source": "rss",
-  "updatedAt": "2026-12-11T23:15:26.867Z"
+  "updatedAt": "2026-12-12T21:58:10.595Z"
 }
