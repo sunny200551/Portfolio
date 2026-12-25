@@ -2,7 +2,7 @@
   "stats": {
     "videoCount": 11,
     "reelCount": 0,
-    "fetchedAt": "2026-12-24T13:40:32.195Z"
+    "fetchedAt": "2026-12-25T13:31:05.523Z"
   },
   "items": [
     {
@@ -157,9 +157,9 @@
         "height": 720
       },
       "publishedAt": "2026-04-30T03:30:06+00:00",
-      "views": 114
+      "views": 115
     }
   ],
   "source": "rss",
-  "updatedAt": "2026-12-24T13:40:32.195Z"
+  "updatedAt": "2026-12-25T13:31:05.523Z"
 }
